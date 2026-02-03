@@ -1,5 +1,4 @@
 import { useState, useEffect } from "react";
-import { ethers } from "ethers";
 
 // ERC-8004 Contract on Base Sepolia
 const IDENTITY_REGISTRY = "0x8004AA63c570c570eBF15376c0dB199918BFe9Fb";
